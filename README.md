@@ -1,6 +1,6 @@
 # 🌱 AgroPanel — Sistema de gestión para finca de cacao y plátano
 
-**Demo en vivo:** https://byronbg7-beep.github.io/agropanel/
+**Demo en vivo:** https://byronbustamanteg700.github.io/agropanel/
 
 Dashboard de gestión agrícola construido para una finca de **1.000 plantas de cacao y 2.900 de plátano** en la costa de Ecuador. Convierte decisiones que normalmente se toman "al ojo" — cuánto fertilizante comprar, cuánto cuesta producir un quintal, si conviene duplicar la finca — en cálculos con números reales del agro ecuatoriano.
 
