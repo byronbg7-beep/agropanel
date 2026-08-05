@@ -1,8 +1,8 @@
 # 🌱 AgroPanel — Sistema de gestión para finca de cacao y plátano
 
-**Demo en vivo:** https://TU-USUARIO.github.io/agropanel/ *(reemplaza TU-USUARIO con tu usuario de GitHub)*
+**Demo en vivo:** https://byronbg7-beep.github.io/agropanel/
 
-Dashboard de gestión agrícola para una finca real de **1.000 plantas de cacao y 2.900 de plátano** en Shumiral (Camilo Ponce Enríquez, Ecuador). Convierte decisiones que normalmente se toman "al ojo" — cuánto fertilizante comprar, cuánto cuesta producir un quintal, si conviene duplicar la finca — en cálculos con números reales del agro ecuatoriano.
+Dashboard de gestión agrícola construido para una finca de **1.000 plantas de cacao y 2.900 de plátano** en la costa de Ecuador. Convierte decisiones que normalmente se toman "al ojo" — cuánto fertilizante comprar, cuánto cuesta producir un quintal, si conviene duplicar la finca — en cálculos con números reales del agro ecuatoriano.
 
 ![Vista general del dashboard](docs/capturas/resumen.png)
 
@@ -38,7 +38,7 @@ Dashboard de gestión agrícola para una finca real de **1.000 plantas de cacao 
 │   ├── analisis_herramientas.md → análisis completo: necesidades, matriz de priorización, roadmap
 │   └── capturas/                → capturas de cada módulo
 └── plantillas/
-    └── Control_Finca_Shumiral.xlsx → libro de control diario (labores, gastos, cosecha, resumen automático)
+    └── Control_Finca.xlsx        → libro de control diario (labores, gastos, cosecha, resumen automático)
 ```
 
 ## Capturas
@@ -59,11 +59,11 @@ El documento [docs/analisis_herramientas.md](docs/analisis_herramientas.md) cont
 
 ## 🇬🇧 English summary
 
-**AgroPanel** is a farm-management dashboard for a real cacao (1,000 trees) and plantain (2,900 plants) smallholding in coastal Ecuador. It models fertilization plans (dose/plant → 50 kg bags → dollars), cost structure and break-even per unit, labor tracking, and a 5-year cash-flow simulator for doubling the farm — with real 2026 Ecuadorian agricultural prices as editable defaults. Built in a single dependency-free HTML/CSS/JS file with hand-rolled SVG charts, automatic dark mode, and an offline-friendly architecture chosen deliberately for rural connectivity. Part of a three-phase roadmap: calculation tools → offline-first field PWA → data analytics on a season of real records.
+**AgroPanel** is a farm-management dashboard built for a cacao (1,000 trees) and plantain (2,900 plants) smallholding in coastal Ecuador. It models fertilization plans (dose/plant → 50 kg bags → dollars), cost structure and break-even per unit, labor tracking, and a 5-year cash-flow simulator for doubling the farm — with real 2026 Ecuadorian agricultural prices as editable defaults. Built in a single dependency-free HTML/CSS/JS file with hand-rolled SVG charts, automatic dark mode, and an offline-friendly architecture chosen deliberately for rural connectivity. Part of a three-phase roadmap: calculation tools → offline-first field PWA → data analytics on a season of real records.
 
 ## Autor
 
-**Byron Bustamante** — productor agrícola y desarrollador, Shumiral, Ecuador.
+**Byron Bustamante** — desarrollador. Proyecto construido para una finca de cacao y plátano de la costa ecuatoriana.
 
 ## Licencia
 

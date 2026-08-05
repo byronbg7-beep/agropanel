@@ -1,6 +1,6 @@
 # Análisis de herramientas tecnológicas para una finca de cacao y plátano
 
-**Finca:** zona de Shumiral (Camilo Ponce Enríquez, Azuay — estribación hacia la costa, Ecuador)
+**Contexto:** finca de la costa ecuatoriana (estribación andina, provincia de Azuay-Guayas)
 **Cultivos:** 1.000 plantas de cacao · 2.900 plantas de plátano
 **Objetivo:** diseñar y construir herramientas digitales de gestión agrícola que además funcionen como proyectos de portafolio de desarrollador.
 **Fecha:** agosto 2026
